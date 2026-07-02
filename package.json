@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.107.0",
+    "dotenv": "^17.4.2",
+    "openai": "^6.45.0"
+  },
+  "name": "test-api-claude",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Test.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
